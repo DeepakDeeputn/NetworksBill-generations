@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invoice Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Invoice Generator</h2>
+    <form onsubmit="generateInvoice(event)">
+      <input type="text" id="customerName" placeholder="Customer Name" required>
+      <input type="text" id="service" placeholder="Service Description" required>
+      <input type="number" id="amount" placeholder="Amount" required>
+      <button type="submit">Generate Invoice</button>
+    </form>
+  </div>
+  <div id="invoiceArea"></div>
+  <script src="html2pdf.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
